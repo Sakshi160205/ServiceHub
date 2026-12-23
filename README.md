@@ -84,7 +84,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder:
+Create a `.env` file inside the backend folder and add:
 
 ```env
 PORT=5000
@@ -92,11 +92,11 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Start the backend server using the script defined in `backend/package.json`.
+Start the backend server using the appropriate script configured in `backend/package.json`.
 
 ### 3. Frontend Setup
 
-Open a new terminal:
+Open a new terminal and navigate to the frontend directory:
 
 ```bash
 cd frontend
@@ -106,7 +106,7 @@ npm run dev
 
 Open the application in your browser:
 
-http://localhost:5173
+**http://localhost:5173**
 
 ## Application Modules
 
