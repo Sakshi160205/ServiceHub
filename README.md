@@ -1,27 +1,32 @@
 # ServiceHub – Home Service Booking Platform
 
-ServiceHub is a full-stack MERN application that connects customers with home service providers. It allows users to explore services, book appointments, and manage bookings through a simple and user-friendly platform.
+ServiceHub is a full-stack MERN application that connects customers with home service providers. It allows users to explore available services, book appointments, and manage bookings through a simple, responsive, and user-friendly platform.
 
 ## Features
 
 ### Customer
 - User registration and login
 - Browse available home services
-- Book and manage appointments
+- Book home service appointments
 - View booking history
 - Cancel bookings
+- Manage customer dashboard
 
 ### Service Provider
-- Manage provider profile
+- Provider login and profile management
 - View customer bookings
-- Accept or reject bookings
+- Accept or reject booking requests
 - Mark bookings as completed
+- Manage provider dashboard
 
 ### Admin
+- Admin authentication
 - View platform statistics
 - Manage users and bookings
-- Add, edit, activate and deactivate services
+- Add and edit services
+- Activate and deactivate services
 - Delete services
+- Manage admin dashboard
 
 ## Technologies Used
 
@@ -31,44 +36,55 @@ ServiceHub is a full-stack MERN application that connects customers with home se
 | Backend | Node.js, Express.js, REST APIs |
 | Database | MongoDB, Mongoose |
 | Authentication | JWT, bcryptjs |
-| Tools | VS Code, MongoDB Compass, Postman, Git, GitHub |
+| Tools | Visual Studio Code, MongoDB Compass, Postman, Git, GitHub |
 
 ## Project Structure
 
 ```text
 ServiceHub/
+│
 ├── backend/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
+│   ├── createAdmin.js
+│   ├── package.json
 │   └── server.js
+│
 ├── frontend/
-│   └── src/
-│       ├── pages/
-│       ├── App.jsx
-│       ├── App.css
-│       └── main.jsx
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   └── package.json
+│
 ├── .gitignore
 └── README.md
 ```
 
 ## Installation & Setup
 
-**1. Clone the repository**
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Sakshi160205/ServiceHub.git
 cd ServiceHub
 ```
 
-**2. Backend setup**
+### 2. Backend Setup
+
+Navigate to the backend directory:
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder:
+Create a `.env` file inside the backend folder and configure the following environment variables:
 
 ```env
 PORT=5000
@@ -76,11 +92,11 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Start the backend using the start script configured in `package.json`.
+Start the backend server using the appropriate script defined in `backend/package.json`.
 
-**3. Frontend setup**
+### 3. Frontend Setup
 
-Open another terminal:
+Open a new terminal and navigate to the frontend directory:
 
 ```bash
 cd frontend
@@ -88,18 +104,20 @@ npm install
 npm run dev
 ```
 
-Open the application:
+Open the application in your browser:
 
-http://localhost:5173
+**http://localhost:5173**
 
 ## Application Modules
 
 - Customer Dashboard
 - Service Provider Dashboard
 - Admin Dashboard
+- User Authentication
 - Service Management
 - Booking Management
-- Authentication System
+- Provider Profile Management
+- Platform Statistics
 
 ## Future Enhancements
 
@@ -115,6 +133,8 @@ http://localhost:5173
 B.E. Computer Engineering
 
 GitHub: [Sakshi160205](https://github.com/Sakshi160205)
+
+**Project Repository:** [ServiceHub – GitHub](https://github.com/Sakshi160205/ServiceHub)
 
 ---
 
