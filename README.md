@@ -84,7 +84,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder and add:
+Create a `.env` file inside the backend folder:
 
 ```env
 PORT=5000
@@ -96,7 +96,7 @@ Start the backend server using the appropriate script configured in `backend/pac
 
 ### 3. Frontend Setup
 
-Open a new terminal and navigate to the frontend directory:
+Open a new terminal:
 
 ```bash
 cd frontend
@@ -104,9 +104,9 @@ npm install
 npm run dev
 ```
 
-Open the application in your browser:
+Open the application:
 
-**http://localhost:5173**
+http://localhost:5173
 
 ## Application Modules
 
